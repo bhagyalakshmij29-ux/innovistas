@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+Flask-CORS
+google-generativeai
+scikit-learn
+numpy
+python-dotenv
